@@ -16,6 +16,7 @@ Founder of **UmiSiven**. I build **UmiFlow**, a public-beta platform for determi
 - [llm-regression-kit](https://github.com/sivien10969/llm-regression-kit) – Deterministic LLM regression evals for CI – catch silent prompt and model regressions.
 - [structured-output-repair](https://github.com/sivien10969/structured-output-repair) – Repair messy LLM JSON outputs transparently – every fix reported, nothing silently changed.
 - [agent-budget-guard](https://github.com/sivien10969/agent-budget-guard) – Hard token, cost, time, and tool-call budgets with loop detection for AI agents.
+- [agent-package-guard](https://github.com/sivien10969/agent-package-guard) – Block hallucinated and typosquatted package installs before your AI agent runs them.
 
 ## Explore
 - Website: https://umisiven.com
