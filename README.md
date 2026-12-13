@@ -8,6 +8,9 @@ Founder of **UmiSiven**. I build **UmiFlow**, a public-beta platform for determi
 - Batch evaluation and verification
 - Developer tools and automation
 
+## Maintaining
+- [umiflow-contract-validator](https://github.com/sivien10969/umiflow-contract-validator) — Deterministic typed-output contract validation for multi-step AI workflows.
+
 ## Explore
 - Website: https://umisiven.com
 - UmiFlow Playground: https://umisiven.com/app
