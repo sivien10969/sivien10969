@@ -14,6 +14,7 @@ Founder of **UmiSiven**. I build **UmiFlow**, a public-beta platform for determi
 - [mcp-repo-scout](https://github.com/sivien10969/mcp-repo-scout) – Safe read-only MCP server for AI coding agents to explore repositories.
 - [agent-skill-guard](https://github.com/sivien10969/agent-skill-guard) – Scan agent skills and instruction files for hidden prompts, secret exfiltration, and excessive permissions.
 - [llm-regression-kit](https://github.com/sivien10969/llm-regression-kit) – Deterministic LLM regression evals for CI — catch silent prompt and model regressions.
+- [structured-output-repair](https://github.com/sivien10969/structured-output-repair) – Repair messy LLM JSON outputs transparently — every fix reported, nothing silently changed.
 
 ## Explore
 - Website: https://umisiven.com
