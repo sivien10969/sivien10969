@@ -13,6 +13,7 @@ Founder of **UmiSiven**. I build **UmiFlow**, a public-beta platform for determi
 - [umiflow-contract-validator](https://github.com/sivien10969/umiflow-contract-validator) – Deterministic typed-output contract validation for multi-step AI workflows.
 - [mcp-repo-scout](https://github.com/sivien10969/mcp-repo-scout) – Safe read-only MCP server for AI coding agents to explore repositories.
 - [agent-skill-guard](https://github.com/sivien10969/agent-skill-guard) – Scan agent skills and instruction files for hidden prompts, secret exfiltration, and excessive permissions.
+- [llm-regression-kit](https://github.com/sivien10969/llm-regression-kit) – Deterministic LLM regression evals for CI — catch silent prompt and model regressions.
 
 ## Explore
 - Website: https://umisiven.com
