@@ -1,16 +1,16 @@
-## Hi there 👋
+# Siven Yuan
 
-<!--
-**sivien10969/sivien10969** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **UmiSiven**. I build **UmiFlow**, a public-beta platform for deterministic, multi-step AI workflows with typed output contracts, approval checkpoints, and reproducible batch verification.
 
-Here are some ideas to get you started:
+## Focus
+- AI workflow orchestration
+- Typed LLM outputs and validation
+- Batch evaluation and verification
+- Developer tools and automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Explore
+- Website: https://umisiven.com
+- UmiFlow Playground: https://umisiven.com/app
+- Documentation: https://umisiven.com/docs
+
+> Building reliable AI systems that can be inspected, verified, and reproduced.
